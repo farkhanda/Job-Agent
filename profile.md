@@ -2,10 +2,10 @@
 
 This repo is public, so do not put your phone number, email or home address here.
 
-- Name: Ali Sample
-- City: Islamabad, Pakistan (looking for remote work)
-- Looking for: junior Python or backend developer jobs
-- Skills: Python, SQL, Git, basic FastAPI
-- Projects: a small library API built with FastAPI and SQLite
-- Experience: 6 months of freelance Python scripting
+- Name: Sadaf Sample
+- City: Karachi, Pakistan (looking for remote work)
+- Looking for: React Native Developer or Junior Front End  jobs
+- Skills: React, SQL, Git, TypeScript
+- Projects: a small Web App built with React Native  and TypeScript
+- Experience: 6 months of freelance React Native experience
 - Languages: Urdu, English
